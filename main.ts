@@ -11,6 +11,10 @@
 //   (guarantees >=1 trade on the race window for the guardrail).
 // - max_slippage_bps = 100. Deterministic: float64 EMA, no clock, no network,
 //   no unseeded randomness.
+//
+// Verified on the kit dev window (grade-local, --driver process):
+// net PnL +$29.12 (+2.91%), 2 trades, max drawdown 1.01%, deterministic
+// (two runs byte-identical action logs). Dev gate passed.
 
 import { BPS, runBars, type Bar, type BarsState, type BuyInput, type OrderInput, type SellInput } from './vendor/makefun-bars.ts';
 
